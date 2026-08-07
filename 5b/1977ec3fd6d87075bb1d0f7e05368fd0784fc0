@@ -1,0 +1,21 @@
+rs/private/cfg_parser.bzl
+  s_2c64cf5002c8ee::t_9bda53c5ca1711 153-154,156-164,171-174,177-220,262-264,282-283,285-293,298
+rs/private/cfg_parser_test.bzl
+  s_2c64cf5002c8ee::t_9e5fa65f040e86 123-238,243
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "5b1977ec3fd6d87075bb1d0f7e05368fd0784fc0",
+  "prompts": {},
+  "sessions": {
+    "s_2c64cf5002c8ee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fd2c5-855b-78c0-8709-69546a5ea7e7",
+        "model": "unknown"
+      },
+      "human_author": "Glenn Sonna <kenpachi.os@gmail.com>"
+    }
+  }
+}
