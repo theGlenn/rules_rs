@@ -1,0 +1,208 @@
+test/unversioned_path_dependency/app/Cargo.toml
+  s_ca855d940e5569::t_9fee69e571806d 1-6
+rs/platforms/constraints/BUILD.bazel
+  s_ca855d940e5569::t_9fee69e571806d 4-19
+  s_ca855d940e5569::t_c04b6e39b7f4e9 3
+3rd_party/lz4-sys/include.MODULE.bazel
+  s_ca855d940e5569::t_9fee69e571806d 1-8
+rs/private/annotations.bzl
+  s_ca855d940e5569::t_9fee69e571806d 1-2,19-23,29,36,54-58,64,71,110-127,134-228,232,237-238,240-265
+test/visibility/allowed/child/BUILD.bazel
+  s_ca855d940e5569::t_9fee69e571806d 1-9
+rs/private/resolver.bzl
+  s_ca855d940e5569::t_9fee69e571806d 157-158
+test/target_triple_constraints_test.bzl
+  s_ca855d940e5569::t_9fee69e571806d 50-51
+rs/private/lint_flags.bzl
+  s_ca855d940e5569::t_9fee69e571806d 1,6,14,20,34-35,40,45,48-54,56,59,65,67-77
+rs/toolchains/toolchain_config_test.bzl
+  s_ca855d940e5569::t_9fee69e571806d 1-158
+test/unversioned_path_dependency/app/src/lib.rs
+  s_ca855d940e5569::t_9fee69e571806d 1-4
+rs/private/git_cargo_workspace_repository.bzl
+  s_ca855d940e5569::t_9fee69e571806d 3,31,49
+rs/private/rust_repository_utils_test.bzl
+  s_ca855d940e5569::t_9fee69e571806d 11-13,30-49,75,83
+rs/toolchains/BUILD.bazel
+  s_ca855d940e5569::t_9fee69e571806d 2,50,81,88,96,99,108-124
+test/rav1e-nasm-0.8.1.patch
+  s_ca855d940e5569::t_9fee69e571806d 3,13-14,16,20-38
+rs/toolchains/module_extension.bzl
+  s_ca855d940e5569::t_9fee69e571806d 3,6,10,12-20,26,28,38-39,45-63,75-78,153-154,156,160-163,166-168,171,177-178,183,189-192,219,225-279,283,287-294,312,314-315,331,334-339,372,375-378,382,385,399,414,425,436,440,447,453,466,472,479,493,505,510,513,516-524,527-532,535-561,594
+rs/private/cfg_parser.bzl
+  s_ca855d940e5569::t_9fee69e571806d 1-2,14,41-42,44-58,71-78,243-256,268,273-289,297,327-335,337-339,381-388,392,400,448,453,457,471
+  s_ca855d940e5569::t_75393a83af5858 211-218,220,348
+test/unversioned_path_dependency/unversioned/src/lib.rs
+  s_ca855d940e5569::t_9fee69e571806d 1
+test/annotation_select_native_dep.cc
+  s_ca855d940e5569::t_9fee69e571806d 1
+test/visibility/repos.bzl
+  s_ca855d940e5569::t_9fee69e571806d 1-57
+test/visibility/workspace/BUILD.bazel
+  s_ca855d940e5569::t_9fee69e571806d 1-4
+test/workspace_lints/package_lints/Cargo.toml
+  s_ca855d940e5569::t_9fee69e571806d 1-7
+rs/private/BUILD.bazel
+  s_ca855d940e5569::t_9fee69e571806d 5,15,23-28,37-38,57-65,327-332,382-391,401-402,423-437
+test/visibility/tests.bzl
+  s_ca855d940e5569::t_9fee69e571806d 1-15
+test/workspace_lints/Cargo.toml
+  s_ca855d940e5569::t_9fee69e571806d 1-7
+rs/BUILD.bazel
+  s_ca855d940e5569::t_9fee69e571806d 80,83
+.bcr/presubmit.yml
+  s_ca855d940e5569::t_9fee69e571806d 11-13
+test/visibility/workspace/src/lib.rs
+  s_ca855d940e5569::t_9fee69e571806d 1-3
+rs/private/git_crate_metadata_repository.bzl
+  s_ca855d940e5569::t_9fee69e571806d 5
+rs/toolchains/tests/BUILD.bazel
+  s_ca855d940e5569::t_9fee69e571806d 1-13
+test/custom_registry_test.py
+  s_ca855d940e5569::t_9fee69e571806d 16,45,119-120,135-142
+rs/private/annotations_test.bzl
+  s_ca855d940e5569::t_9fee69e571806d 1-265
+rs/private/repository_utils.bzl
+  s_ca855d940e5569::t_9fee69e571806d 79-84,92,179,186-188,199,221,232-233,256,266-267,279-280,310,320,337,344-347
+rs/toolchains/declare_rustc_toolchains.bzl
+  s_ca855d940e5569::t_9fee69e571806d 5-6,23-26,28,31-34,37-49,52-70,72-79,84-88,90-125,127-130,132,139,141,144-148,159-160,218,232,236,243-248,262,274
+test/Cargo.toml
+  s_ca855d940e5569::t_9fee69e571806d 9-11
+rs/extensions.bzl
+  s_ca855d940e5569::t_9fee69e571806d 3,25,30,53-81,131,150,316-329,343-345,349,355,369,383,389-393,480-508,511-512,514,516-517,521-525,527-530,533-538,540-550,561-564,590,592-604,641-647,689,746,779,830,834,836,842,950-953,973-1013,1016,1114-1116,1124-1127,1135-1144,1149
+3rd_party/libbpf-sys/include.MODULE.bazel
+  s_ca855d940e5569::t_9fee69e571806d 1-8
+MODULE.bazel
+  s_ca855d940e5569::t_9fee69e571806d 3,32-33,36-39,66,196
+3rd_party/curl-sys/include.MODULE.bazel
+  s_ca855d940e5569::t_9fee69e571806d 1-8
+test/annotation_select_rust_dep.rs
+  s_ca855d940e5569::t_9fee69e571806d 1
+test/unversioned_path_dependency/unversioned/Cargo.toml
+  s_ca855d940e5569::t_9fee69e571806d 1-3
+test/visibility/workspace/Cargo.toml
+  s_ca855d940e5569::t_9fee69e571806d 1-7
+test/many_workspace_deps/Cargo.toml
+  s_ca855d940e5569::t_9fee69e571806d 18,29,31,33,60
+rs/private/rust_crate.bzl
+  s_ca855d940e5569::t_9fee69e571806d 1-238
+test/workspace_lints/package_lints/BUILD.bazel
+  s_ca855d940e5569::t_9fee69e571806d 1-11
+test/unversioned_path_dependency/Cargo.toml
+  s_ca855d940e5569::t_9fee69e571806d 1-4
+test/MODULE.bazel
+  s_ca855d940e5569::t_9fee69e571806d 2,93,129,137,152,173,190-200,204-225,236-243,272-289,305,307-309,311-315,317-319,321-323,325,327,330,332,342,377,379,404,406,426-466
+rs/toolchains/toolchain_config.bzl
+  s_ca855d940e5569::t_9fee69e571806d 1-74
+rs/experimental/miri/private/compile.bzl
+  s_ca855d940e5569::t_9fee69e571806d 301,329
+rs/private/lint_flags_test.bzl
+  s_ca855d940e5569::t_9fee69e571806d 2,16-69,74,101,122,125-134,136-177,181,187-188,191-192
+test/wasmtime-internal-component-macro.patch
+  s_ca855d940e5569::t_9fee69e571806d 1-15
+rs/private/rust_repository_utils.bzl
+  s_ca855d940e5569::t_9fee69e571806d 5,66-72,78-79,88
+rs/private/host_cargo_repository.bzl
+  s_ca855d940e5569::t_9fee69e571806d 1-12
+rs/private/rustc_src_repository.bzl
+  s_ca855d940e5569::t_9fee69e571806d 131,183
+3rd_party/libusb1-sys/include.MODULE.bazel
+  s_ca855d940e5569::t_9fee69e571806d 1-8
+test/cargo_manifest_path_env/manifest_path_probe/src/lib.rs
+  s_ca855d940e5569::t_9fee69e571806d 1-2
+rs/private/cargo_workspace_graph.bzl
+  s_ca855d940e5569::t_9fee69e571806d 181-190,683-684,767,782-785
+test/workspace_lints/opted_out/BUILD.bazel
+  s_ca855d940e5569::t_9fee69e571806d 1-11
+rs/private/cfg_parser_test.bzl
+  s_ca855d940e5569::t_75393a83af5858 226
+  s_ca855d940e5569::t_9fee69e571806d 1-2,21-27,52-60,78-98
+rs/private/visibility.bzl
+  s_ca855d940e5569::t_9fee69e571806d 1-19
+test/objc-sys.patch
+  s_ca855d940e5569::t_9fee69e571806d 1-12
+test/workspace_lints/opted_in/BUILD.bazel
+  s_ca855d940e5569::t_9fee69e571806d 1-11
+test/visibility/allowed/BUILD.bazel
+  s_ca855d940e5569::t_9fee69e571806d 1-30
+test/datafusion-common.patch
+  s_ca855d940e5569::t_9fee69e571806d 1-13
+rs/private/toolchain_labels_repository.bzl
+  s_ca855d940e5569::t_9fee69e571806d 1-13
+rs/private/toolchains_repository.bzl
+  s_ca855d940e5569::t_9fee69e571806d 3,8,13,15-27,34-44,67
+rs/private/bpf_linker_repository.bzl
+  s_ca855d940e5569::t_9fee69e571806d 3,6-11
+3rd_party/aws-lc-sys/defs.bzl
+  s_ca855d940e5569::t_9fee69e571806d 72-75
+.github/workflows/release.yaml
+  s_ca855d940e5569::t_9fee69e571806d 28-31
+README.md
+  s_ca855d940e5569::t_9fee69e571806d 44,67-113,178-222,234-335,343-379,446-447,599,617
+rs/private/rustc_repository.bzl
+  s_ca855d940e5569::t_9fee69e571806d 57-61,65-69,73,76,84,94
+test/BUILD.bazel
+  s_ca855d940e5569::t_9fee69e571806d 3,19,44-55,75-102,211-242,442,447
+test/unversioned_path_dependency/BUILD.bazel
+  s_ca855d940e5569::t_9fee69e571806d 1-8
+test/workspace_lints/package_lints/src/lib.rs
+  s_ca855d940e5569::t_9fee69e571806d 1-5
+rs/toolchains/tests/declare_rustc_toolchains_test.bzl
+  s_ca855d940e5569::t_9fee69e571806d 1-129
+test/workspace_lints/opted_out/src/lib.rs
+  s_ca855d940e5569::t_9fee69e571806d 1-5
+3rd_party/libnghttp2-sys/include.MODULE.bazel
+  s_ca855d940e5569::t_9fee69e571806d 1-8
+rs/private/crate_repository.bzl
+  s_ca855d940e5569::t_9fee69e571806d 2,5,20,24-25,47-50,58
+rs/private/cargo_workspace_graph_test.bzl
+  s_ca855d940e5569::t_9fee69e571806d 2,310-400,404,408
+rs/private/visibility_test.bzl
+  s_ca855d940e5569::t_9fee69e571806d 1-20
+rs/platforms/triples.bzl
+  s_ca855d940e5569::t_9fee69e571806d 29-30,186,214-215
+tools/rust_analyzer/BUILD.bazel
+  s_ca855d940e5569::t_9fee69e571806d 59-63,78-79
+test/cargo_manifest_path_env/src/lib.rs
+  s_ca855d940e5569::t_9fee69e571806d 1-2
+test/visibility/BUILD.bazel
+  s_ca855d940e5569::t_9fee69e571806d 1-22
+rs/rules_rust.bzl
+  s_ca855d940e5569::t_9fee69e571806d 34-36
+test/workspace_lints/opted_in/src/lib.rs
+  s_ca855d940e5569::t_9fee69e571806d 1-6
+test/workspace_lints_test.bzl
+  s_ca855d940e5569::t_9fee69e571806d 1-88
+test/workspace_lints/opted_in/Cargo.toml
+  s_ca855d940e5569::t_9fee69e571806d 1-7
+test/workspace_lints/opted_out/Cargo.toml
+  s_ca855d940e5569::t_9fee69e571806d 1-4
+MODULE.bazel.lock
+  s_ca855d940e5569::t_dc1c2321f2477c 41,45-46,57,85-86,100-101,103,125,132,144,161-162,174-175,224-225,230-231,236,244,252-253,258-260,473-474,642,782,1034
+test/MODULE.bazel.lock
+  s_ca855d940e5569::t_e803066c1f03f1 26-27,35-36,59,73,99-100,138-139,171,220-221,232,234-235,288,295-296,301,311-313,326-327,3671,3710-3811
+test/many_workspace_deps/Cargo.lock
+  s_ca855d940e5569::t_7d8e5e65121d66 4342-4355,10327-10337,10395-10404,10548-10559,11274-11285,19498,19506-19507,19511-19512
+test/unversioned_path_dependency/Cargo.lock
+  s_ca855d940e5569::t_e6651fa159833a 1-14
+test/visibility/workspace/Cargo.lock
+  s_ca855d940e5569::t_67322e9adbeca8 1-12
+test/workspace_lints/Cargo.lock
+  s_ca855d940e5569::t_e5f3173bd605b7 1-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "04a94360281c7cd839eaf4c16c001942ec40d371",
+  "prompts": {},
+  "sessions": {
+    "s_ca855d940e5569": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fdbfd-d02f-7150-8f75-52682138d3fe",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Glenn Sonna <3216616+theGlenn@users.noreply.github.com>"
+    }
+  }
+}
